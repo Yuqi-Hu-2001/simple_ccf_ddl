@@ -2,7 +2,7 @@
 
 A simplified, beautiful, and automatically-updated website tracking submission deadlines for top AI/CV/ML conferences.
 
-**🌐 Live Site**: [https://jackhu-bme.github.io/simple_ccf_ddl/](https://jackhu-bme.github.io/simple_ccf_ddl/)
+**🌐 Live Site**: [https://yuqi-hu-2001.github.io/simple_ccf_ddl/](https://yuqi-hu-2001.github.io/simple_ccf_ddl/)
 
 **📖 中文文档**: [README_CN.md](README_CN.md)
 
